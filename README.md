@@ -2,7 +2,7 @@ Welcome to your project
 Project info
 How can I edit this code?
 
-คุณสามารถแก้ไขโค้ดได้หลายวิธีตามที่สะดวก:
+สามารถแก้ไขโค้ดได้หลายวิธีตามที่สะดวก:
 
 ใช้ IDE ที่คุณถนัด
 
